@@ -24,18 +24,18 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "Kamera",
-      url: "https://github.com/smileidentity/kamera-spm/releases/download/v1.4.1-SNAPSHOT.44/Kamera.xcframework.zip",
-      checksum: "7495eea2a89efd2c2caf79e7ed93b588f7ab3a38022ac5a2469105e834161ccf"
+      url: "https://github.com/smileidentity/kamera-spm/releases/download/v1.4.1-SNAPSHOT.45/Kamera.xcframework.zip",
+      checksum: "2d55de57cb9460ceb86b132a4dd6a5ecee03152e24d340ae52a346fa5aeb0cf3"
     ),
     .binaryTarget(
       name: "KameraVision",
-      url: "https://github.com/smileidentity/kamera-spm/releases/download/v1.4.1-SNAPSHOT.44/KameraVision.xcframework.zip",
-      checksum: "7c5aaa071d4cdcc5ec10e91c353a4366a31f76860108e929faf12760c849ca06"
+      url: "https://github.com/smileidentity/kamera-spm/releases/download/v1.4.1-SNAPSHOT.45/KameraVision.xcframework.zip",
+      checksum: "e90af72b6712e063b0bb702196155eb5339793c962d79eb71f6c71b526b76804"
     ),
     .binaryTarget(
       name: "KameraTesting",
-      url: "https://github.com/smileidentity/kamera-spm/releases/download/v1.4.1-SNAPSHOT.44/KameraTesting.xcframework.zip",
-      checksum: "013cb7330a3cc5a2ec273d21124a024bf3435792de4ecc3baf2ba23a677cadff"
+      url: "https://github.com/smileidentity/kamera-spm/releases/download/v1.4.1-SNAPSHOT.45/KameraTesting.xcframework.zip",
+      checksum: "7d1764f0c9605e7696de41d9dc2c0ec90551097b7eba24e201478faccdc88035"
     ),
   ]
 )
