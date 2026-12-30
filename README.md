@@ -10,7 +10,7 @@ The Swift Package Manager distribution of **kamera**, the camera engine behind t
 ## Install
 
 ```swift
-.package(url: "https://github.com/smileidentity/kamera-spm", exact: "1.1.0")
+.package(url: "https://github.com/smileidentity/kamera-spm", exact: "1.4.0")
 ```
 
 Pin it exactly. An app that also uses a Smile ID SDK takes the version that SDK pins, or leaves
